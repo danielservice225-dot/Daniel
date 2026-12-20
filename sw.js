@@ -1,5 +1,5 @@
-const CACHE_NAME = "daniel-aura-shell-v2";
-const APP_SHELL = ["/", "/manifest.webmanifest", "/jean.png"];
+const CACHE_NAME = "daniel-aura-shell-v3";
+const APP_SHELL = ["/", "/manifest.webmanifest", "/jean.png?v=20261220"];
 
 self.addEventListener("install", event => {
   event.waitUntil(
