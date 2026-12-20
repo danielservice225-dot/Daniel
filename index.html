@@ -10,8 +10,8 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Daniel Aura">
   <link rel="manifest" href="/manifest.webmanifest">
-  <link rel="icon" href="/icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/icon.svg">
+  <link rel="icon" href="/jean.png" type="image/png">
+  <link rel="apple-touch-icon" href="/jean.png">
   <title>Daniel — Aura 2.0</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -229,39 +229,16 @@
     }
 
     .logo-orb {
-      position: relative;
-      display: grid;
-      place-items: center;
+      display: block;
       width: 38px;
       height: 38px;
       flex: 0 0 38px;
+      object-fit: cover;
+      object-position: center;
       border-radius: 50%;
-      background:
-        radial-gradient(circle at 32% 25%, rgba(255,255,255,0.92), transparent 13%),
-        conic-gradient(from 210deg, #4de4ef, #756bff, #d66cdd, #4de4ef);
-      box-shadow:
-        0 0 26px rgba(124, 103, 255, 0.34),
-        inset 0 0 12px rgba(255, 255, 255, 0.28);
-    }
-
-    .logo-orb::before {
-      position: absolute;
-      inset: 4px;
-      content: "";
-      border-radius: inherit;
-      background: rgba(8, 9, 16, 0.52);
-      border: 1px solid rgba(255, 255, 255, 0.26);
-      backdrop-filter: blur(3px);
-    }
-
-    .logo-orb::after {
-      position: relative;
-      width: 8px;
-      height: 8px;
-      content: "";
-      border-radius: 50%;
-      background: white;
-      box-shadow: 0 0 12px white;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 0 22px rgba(124, 103, 255, 0.28);
+      background: #10131d;
     }
 
     .brand-copy {
@@ -2788,7 +2765,7 @@
   <div class="app-shell">
     <aside class="sidebar" aria-label="Navigation principale">
       <button class="brand brand-button" data-nav="assistant" aria-label="Retour à l’assistant">
-        <span class="logo-orb" aria-hidden="true"></span>
+        <img class="logo-orb" src="/jean.png" alt="Logo Daniel">
         <span class="brand-copy">
           <span class="brand-name">Daniel</span>
           <span class="brand-subtitle">Aura 2.0</span>
@@ -2852,7 +2829,7 @@
     <div class="shell-main">
       <header class="topbar">
         <div class="mobile-brand">
-          <span class="logo-orb" aria-hidden="true"></span>
+          <img class="logo-orb" src="/jean.png" alt="Logo Daniel">
           <span class="brand-copy">
             <span class="brand-name">Daniel</span>
             <span class="brand-subtitle">Aura 2.0</span>
