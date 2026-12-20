@@ -14,15 +14,15 @@
   "categories": ["productivity", "education", "utilities"],
   "icons": [
     {
-      "src": "/icon.svg",
+      "src": "/jean.png",
       "sizes": "any",
-      "type": "image/svg+xml",
+      "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icon.svg",
+      "src": "/jean.png",
       "sizes": "any",
-      "type": "image/svg+xml",
+      "type": "image/png",
       "purpose": "maskable"
     }
   ]
