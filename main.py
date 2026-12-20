@@ -248,6 +248,15 @@ async def chat(payload: ChatRequest):
     )
 
 
+@app.get("/jean.png", include_in_schema=False)
+async def pwa_logo():
+    logo_path = BASE_DIR / "jean.png"
+    if logo_path.exists():
+        # Le fichier jean.png contient actuellement une image JPEG : servir le bon type MIME.
+        return FileResponse(logo_path, media_type="image/jpeg", headers={"Cache-Control": "public, max-age=0, must-revalidate"})
+    raise HTTPException(status_code=404, detail="Logo introuvable.")
+
+
 @app.get("/manifest.webmanifest", include_in_schema=False)
 async def pwa_manifest():
     manifest_path = BASE_DIR / "manifest.webmanifest"
